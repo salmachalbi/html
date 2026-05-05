@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><title>06 - Catalogue</title><link rel="stylesheet" href="shared.css"></head><body style="padding-bottom:90px;">
+<div style="padding:52px 20px 20px;">
+  <h2 style="font-family:'Playfair Display',serif; font-size:22px; letter-spacing:0.2em; text-transform:uppercase; text-align:center; color:var(--text-dark); margin-bottom:20px;">Le Catalogue</h2>
+
+  <div style="display:flex; align-items:center; gap:10px; background:var(--ivory); border-radius:50px; padding:13px 18px; margin-bottom:22px;">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <span style="font-size:13px; color:var(--text-light); font-family:'DM Sans',sans-serif;">Nom, époque, style…</span>
+  </div>
+
+  <p class="section-label">Par époque</p>
+  <div style="display:flex; gap:8px; overflow-x:auto; margin-bottom:18px; scrollbar-width:none; padding-bottom:4px;">
+    <span class="chip">Toutes</span>
+    <span class="chip active">60s</span>
+    <span class="chip">50s</span>
+    <span class="chip">70s</span>
+    <span class="chip">80s</span>
+    <span class="chip">90s</span>
+  </div>
+
+  <p class="section-label">Par pièce</p>
+  <div style="display:flex; gap:8px; overflow-x:auto; margin-bottom:20px; scrollbar-width:none; padding-bottom:4px;">
+    <span class="chip active">Tous</span>
+    <span class="chip">Robes</span>
+    <span class="chip">Vestes</span>
+    <span class="chip">Pantalons</span>
+    <span class="chip">Accessoires</span>
+  </div>
+
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+    <p style="font-size:12px; color:var(--text-muted); font-style:italic;">1 trésors trouvés</p>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+  </div>
+
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+    <div style="border-radius:12px; overflow:hidden;">
+      <div style="width:100%; aspect-ratio:3/4; background:linear-gradient(145deg,#C8A882,#B8795A); display:flex; align-items:center; justify-content:center; font-size:52px;">🧥</div>
+      <div style="padding:10px 4px;">
+        <p style="font-size:10px; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase;">60s · Pièce unique</p>
+        <p style="font-family:'Playfair Display',serif; font-size:13px; color:var(--text-dark); margin:3px 0;">Veste Mod Courrèges</p>
+        <p style="font-size:13px; font-weight:500; color:var(--brown-dark);">350€</p>
+      </div>
+    </div>
+    <div style="border-radius:12px; overflow:hidden;">
+      <div style="width:100%; aspect-ratio:3/4; background:linear-gradient(145deg,#D4B896,#C4A47C); display:flex; align-items:center; justify-content:center; font-size:52px;">👗</div>
+      <div style="padding:10px 4px;">
+        <p style="font-size:10px; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase;">60s · Pièce unique</p>
+        <p style="font-family:'Playfair Display',serif; font-size:13px; color:var(--text-dark); margin:3px 0;">Ensemble Mod Carreaux</p>
+        <p style="font-size:13px; font-weight:500; color:var(--brown-dark);">140€</p>
+      </div>
+    </div>
+    <div style="border-radius:12px; overflow:hidden;">
+      <div style="width:100%; aspect-ratio:3/4; background:linear-gradient(145deg,#B8956A,#C8A882); display:flex; align-items:center; justify-content:center; font-size:52px;">🥻</div>
+      <div style="padding:10px 4px;">
+        <p style="font-size:10px; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase;">50s · Pièce unique</p>
+        <p style="font-family:'Playfair Display',serif; font-size:13px; color:var(--text-dark); margin:3px 0;">Robe Dior New Look</p>
+        <p style="font-size:13px; font-weight:500; color:var(--brown-dark);">620€</p>
+      </div>
+    </div>
+    <div style="border-radius:12px; overflow:hidden;">
+      <div style="width:100%; aspect-ratio:3/4; background:linear-gradient(145deg,#8B6F5E,#A08060); display:flex; align-items:center; justify-content:center; font-size:52px;">🧣</div>
+      <div style="padding:10px 4px;">
+        <p style="font-size:10px; color:var(--text-muted); letter-spacing:0.1em; text-transform:uppercase;">70s · Pièce unique</p>
+        <p style="font-family:'Playfair Display',serif; font-size:13px; color:var(--text-dark); margin:3px 0;">Cape Bohème Yves</p>
+        <p style="font-size:13px; font-weight:500; color:var(--brown-dark);">280€</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-bar">
+  <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+  <div class="nav-item active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+  <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+  <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+</div>
+</body></html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><title>09 - Shipping</title><link rel="stylesheet" href="shared.css"></head><body>
+<div style="padding:56px 24px 40px;">
+  <div style="display:flex; align-items:center; justify-content:center; position:relative; margin-bottom:36px;">
+    <div class="back-btn" style="position:absolute; left:0;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    </div>
+    <p style="font-size:12px; letter-spacing:0.22em; text-transform:uppercase; color:var(--text-dark);">Expédition</p>
+  </div>
+
+  <div style="display:flex; align-items:center; gap:14px; margin-bottom:32px;">
+    <div class="step-indicator">1</div>
+    <h3 style="font-family:'Playfair Display',serif; font-size:22px; font-weight:500; color:var(--text-dark);">Détails de livraison</h3>
+  </div>
+
+  <p class="section-label" style="margin-bottom:8px;">Destinataire</p>
+  <div class="input-group"><input type="text" placeholder="Prénom & Nom"></div>
+
+  <p class="section-label" style="margin-top:18px; margin-bottom:8px;">Adresse</p>
+  <div class="input-group"><input type="text" placeholder="15 Avenue des Champs-Élysées"></div>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:4px;">
+    <div class="input-group"><input type="text" placeholder="75008"></div>
+    <div class="input-group"><input type="text" placeholder="Paris"></div>
+  </div>
+
+  <p class="section-label" style="margin-top:24px; margin-bottom:14px;">Mode de transport</p>
+
+  <div style="border:1px solid var(--brown-dark); border-radius:12px; padding:16px 18px; display:flex; align-items:center; gap:14px; margin-bottom:10px; background:var(--ivory);">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-mid)" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+    <div style="flex:1;">
+      <p style="font-size:12px; font-weight:500; color:var(--text-dark); letter-spacing:0.08em;">STANDARD HÉRITAGE</p>
+      <p style="font-size:11px; color:var(--text-muted); font-style:italic;">Livré sous 3-5 jours</p>
+    </div>
+    <p style="font-size:13px; font-weight:500; color:var(--brown-dark);">Inclus</p>
+  </div>
+
+  <div style="border:0.5px solid var(--cream); border-radius:12px; padding:16px 18px; display:flex; align-items:center; gap:14px; margin-bottom:36px; background:var(--white);">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-light)" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+    <div style="flex:1;">
+      <p style="font-size:12px; color:var(--text-mid); letter-spacing:0.08em;">EXPRESS SIGNATURE</p>
+      <p style="font-size:11px; color:var(--text-muted); font-style:italic;">Livré demain</p>
+    </div>
+    <p style="font-size:13px; color:var(--text-mid);">+12€</p>
+  </div>
+
+  <button class="btn-primary">Continuer vers le paiement</button>
+</div>
+</body></html>
